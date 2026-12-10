@@ -1,0 +1,181 @@
+iso3c,country,income_group,gap_infrastructure,gap_health,gap_education
+ABW,Aruba,EM,0.303,,
+AFG,Afghanistan,LIC,0.268,0.194,0.372
+AGO,Angola,EM,0.439,0.174,0.319
+ALB,Albania,EM,0.292,0.182,0.289
+ARE,United Arab Emirates,EM,0.274,0.173,0.273
+ARG,Argentina,EM,0.263,0.176,0.287
+ARM,Armenia,EM,0.284,0.175,0.3
+AUS,Australia,AE,0.269,0.188,0.283
+AUT,Austria,AE,0.257,0.186,0.294
+AZE,Azerbaijan,EM,0.26,0.178,0.281
+BDI,Burundi,LIC,0.334,0.147,0.275
+BEL,Belgium,AE,0.264,0.181,0.294
+BEN,Benin,LIC,0.389,0.182,0.307
+BFA,Burkina Faso,LIC,0.387,0.172,0.348
+BGD,Bangladesh,LIC,0.28,0.157,0.242
+BGR,Bulgaria,EM,0.243,0.196,0.288
+BHR,Bahrain,EM,0.265,0.169,0.285
+BIH,Bosnia and Herzegovina,EM,0.28,0.191,0.283
+BLR,Belarus,EM,,0.198,0.298
+BLZ,Belize,EM,0.272,0.198,0.306
+BOL,Bolivia,EM,0.273,0.187,0.285
+BRA,Brazil,EM,0.247,0.178,0.284
+BRB,Barbados,EM,0.294,0.186,0.291
+BRN,Brunei Darussalam,EM,0.258,0.172,0.285
+BTN,Bhutan,LIC,0.287,0.167,0.234
+BWA,Botswana,EM,0.276,0.198,0.252
+CAN,Canada,AE,0.269,0.189,0.301
+CHE,Switzerland,AE,0.252,0.18,0.278
+CHL,Chile,EM,0.256,0.182,0.288
+CHN,China,EM,0.216,0.197,0.315
+CIV,CÃ´te d'Ivoire,LIC,0.324,0.177,0.301
+CMR,Cameroon,LIC,0.269,0.154,0.265
+COD,"Congo, Democratic Republic of the",LIC,0.523,0.203,0.312
+COG,"Congo, Republic of",LIC,0.39,0.197,0.322
+COL,Colombia,EM,0.261,0.173,0.288
+COM,Comoros,LIC,0.4,0.189,0.304
+CPV,Cabo Verde,EM,0.249,0.18,
+CRI,Costa Rica,EM,0.244,0.173,0.277
+CYP,Cyprus,AE,,0.198,0.281
+CZE,Czech Republic,AE,0.262,0.189,0.283
+DEU,Germany,AE,0.254,0.192,0.297
+DJI,Djibouti,LIC,0.345,0.175,0.255
+DMA,Dominica,EM,0.308,,0.278
+DNK,Denmark,AE,,0.184,0.292
+DOM,Dominican Republic,EM,0.25,0.188,0.284
+DZA,Algeria,EM,0.268,0.171,0.298
+ECU,Ecuador,EM,0.271,0.181,0.293
+EGY,Egypt,EM,0.247,0.19,0.268
+ESP,Spain,AE,,0.18,0.285
+EST,Estonia,AE,0.247,0.187,0.284
+ETH,Ethiopia,LIC,0.406,0.143,0.294
+FIN,Finland,AE,0.25,0.19,0.29
+FJI,Fiji,EM,,0.209,0.279
+FRA,France,AE,0.243,0.181,0.286
+GAB,Gabon,EM,0.288,0.184,0.313
+GBR,United Kingdom,AE,0.246,0.194,0.283
+GEO,Georgia,EM,0.26,0.215,0.293
+GHA,Ghana,LIC,0.306,0.197,0.278
+GIN,Guinea,LIC,0.344,0.199,0.284
+GNB,Guinea-Bissau,LIC,0.397,0.173,0.343
+GNQ,Equatorial Guinea,EM,0.417,0.211,0.342
+GRC,Greece,AE,0.239,0.181,0.265
+GRD,Grenada,EM,0.32,,
+GTM,Guatemala,EM,0.231,0.181,0.275
+GUY,Guyana,EM,0.273,0.197,0.293
+HND,Honduras,LIC,0.214,0.187,0.309
+HRV,Croatia,AE,0.268,0.184,0.282
+HTI,Haiti,LIC,0.377,0.175,0.252
+HUN,Hungary,EM,,0.184,0.283
+IDN,Indonesia,EM,0.221,0.193,0.279
+IND,India,EM,0.22,0.172,0.27
+IRL,Ireland,AE,0.254,0.186,0.291
+IRN,Iran,EM,0.231,0.176,0.276
+IRQ,Iraq,EM,0.283,0.169,0.28
+ISL,Iceland,AE,0.256,0.196,0.29
+ISR,Israel,AE,0.241,0.183,0.3
+ITA,Italy,AE,0.267,0.178,0.286
+JAM,Jamaica,EM,,0.188,0.299
+JOR,Jordan,EM,0.244,0.159,0.273
+JPN,Japan,AE,0.256,0.185,
+KAZ,Kazakhstan,EM,0.267,0.166,0.268
+KEN,Kenya,LIC,0.355,0.185,0.276
+KGZ,Kyrgyz Republic,LIC,,0.185,0.279
+KHM,Cambodia,LIC,0.263,0.187,0.301
+KIR,Kiribati,LIC,,0.201,0.308
+KNA,St. Kitts and Nevis,EM,0.323,,
+KOR,Korea,AE,0.244,0.181,0.295
+KWT,Kuwait,EM,0.261,0.168,
+LAO,Lao P.D.R.,LIC,,0.164,0.288
+LBN,Lebanon,EM,0.215,0.177,0.258
+LBR,Liberia,LIC,,0.184,0.156
+LBY,Libya,EM,,0.221,
+LCA,St. Lucia,EM,0.312,,0.292
+LKA,Sri Lanka,EM,,0.163,0.303
+LSO,Lesotho,LIC,0.384,0.256,0.293
+LTU,Lithuania,AE,0.244,0.194,0.281
+LUX,Luxembourg,AE,0.289,0.179,0.286
+LVA,Latvia,AE,0.25,0.199,0.287
+MAC,Macao SAR,AE,0.305,0.223,0.306
+MAR,Morocco,EM,0.215,0.184,0.267
+MDA,Moldova,LIC,0.251,0.205,0.292
+MDG,Madagascar,LIC,0.342,0.166,0.293
+MDV,Maldives,EM,0.311,0.176,0.299
+MEX,Mexico,EM,0.235,0.179,0.281
+MKD,Macedonia,EM,0.272,0.197,0.285
+MLI,Mali,LIC,0.346,0.177,0.355
+MMR,Myanmar,LIC,0.265,0.189,0.299
+MNG,Mongolia,EM,0.263,0.17,0.279
+MOZ,Mozambique,LIC,,0.192,0.276
+MRT,Mauritania,LIC,,0.186,0.31
+MUS,Mauritius,EM,0.256,0.195,0.283
+MWI,Malawi,LIC,0.377,0.153,0.275
+MYS,Malaysia,EM,0.256,0.187,0.278
+NAM,Namibia,EM,0.293,0.195,0.28
+NER,Niger,LIC,0.505,0.184,0.344
+NGA,Nigeria,LIC,0.281,0.199,0.355
+NIC,Nicaragua,LIC,0.279,0.174,0.295
+NLD,Netherlands,AE,0.258,0.189,0.291
+NOR,Norway,AE,,0.18,0.294
+NPL,Nepal,LIC,0.242,0.191,0.266
+NRU,Nauru,EM,,,0.299
+NZL,New Zealand,AE,0.269,0.186,0.285
+OMN,Oman,EM,0.257,0.179,0.262
+PAK,Pakistan,EM,0.236,0.181,0.28
+PAN,Panama,EM,0.265,0.182,0.304
+PER,Peru,EM,0.259,0.186,0.282
+PHL,Philippines,EM,0.252,0.191,0.303
+PLW,Palau,EM,,,0.293
+POL,Poland,EM,0.278,0.191,0.287
+PRT,Portugal,AE,0.251,0.179,0.282
+PRY,Paraguay,EM,0.228,0.198,0.296
+PSE,West Bank and Gaza,EM,0.283,0.246,0.291
+QAT,Qatar,EM,,0.178,0.276
+ROU,Romania,EM,0.269,0.196,0.32
+RUS,Russia,EM,0.239,0.191,0.292
+RWA,Rwanda,LIC,0.317,0.15,0.29
+SAU,Saudi Arabia,EM,0.305,0.176,
+SDN,Sudan,LIC,,0.187,0.338
+SEN,Senegal,LIC,0.228,0.173,0.295
+SLB,Solomon Islands,LIC,,,0.368
+SLE,Sierra Leone,LIC,0.37,0.175,0.268
+SLV,El Salvador,EM,0.248,0.203,0.286
+SOM,Somalia,LIC,,0.201,
+SRB,Serbia,EM,0.266,0.188,0.274
+SSD,South Sudan,LIC,0.471,0.166,0.338
+STP,SÃ£o TomÃ© and Principe,LIC,0.372,0.2,0.29
+SUR,Suriname,EM,0.263,0.178,0.364
+SVK,Slovak Republic,AE,0.262,0.187,0.295
+SVN,Slovenia,AE,0.242,0.18,0.285
+SWE,Sweden,AE,,0.189,0.292
+SWZ,Eswatini,EM,0.33,0.23,0.272
+SYC,Seychelles,EM,0.276,0.19,0.311
+TCD,Chad,LIC,0.414,0.191,0.347
+TGO,Togo,LIC,0.359,0.191,0.309
+THA,Thailand,EM,0.262,0.196,0.278
+TJK,Tajikistan,LIC,0.321,0.168,0.335
+TKM,Turkmenistan,EM,0.278,0.186,0.386
+TLS,Timor-Leste,LIC,0.273,0.218,0.245
+TON,Tonga,EM,,0.196,0.293
+TTO,Trinidad and Tobago,EM,0.278,0.189,0.326
+TUN,Tunisia,EM,0.243,0.184,0.283
+TUR,Turkey,EM,0.244,0.185,0.278
+TUV,Tuvalu,EM,,,0.341
+TWN,Taiwan Province of China,AE,,,
+TZA,Tanzania,LIC,0.315,0.163,0.294
+UGA,Uganda,LIC,0.423,0.146,0.27
+UKR,Ukraine,EM,0.251,0.184,0.284
+URY,Uruguay,EM,,0.193,0.297
+USA,United States,AE,0.246,,
+UZB,Uzbekistan,LIC,0.287,0.19,0.308
+VCT,St. Vincent and the Grenadines,EM,0.353,,0.313
+VEN,Venezuela,EM,0.298,0.175,0.228
+VNM,Vietnam,EM,0.24,0.186,0.286
+VUT,Vanuatu,EM,,,0.296
+WSM,Samoa,EM,,,0.301
+XKX,Kosovo,EM,,0.199,
+YEM,Yemen,LIC,0.28,0.168,0.256
+ZAF,South Africa,EM,0.255,0.241,0.282
+ZMB,Zambia,LIC,0.339,0.179,0.274
+ZWE,Zimbabwe,LIC,0.419,0.094,0.214

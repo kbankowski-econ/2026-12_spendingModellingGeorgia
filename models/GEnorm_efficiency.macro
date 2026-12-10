@@ -1,0 +1,4 @@
+% Georgia efficiency gaps (Bankowski et al. 2026, 2023 values; human capital is
+% the average of the health and education gaps, 0.215 and 0.293)
+eGI_ss=0.260;
+eGE_ss=0.254;

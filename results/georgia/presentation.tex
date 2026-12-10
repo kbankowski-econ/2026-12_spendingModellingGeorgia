@@ -1,0 +1,320 @@
+\documentclass[aspectratio=169, 11pt, t]{beamer}
+
+% --- Theme and Colors ---
+\usetheme{Boadilla}
+\usecolortheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize items}[circle]
+\setbeamertemplate{enumerate items}[default]
+
+\definecolor{MyBlue}{RGB}{0, 51, 102}
+\definecolor{BoxGrey}{RGB}{245, 245, 247}
+\setbeamercolor{title}{fg=MyBlue}
+\setbeamercolor{frametitle}{fg=MyBlue}
+\setbeamercolor{structure}{fg=MyBlue}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{colortbl}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{caption}
+\captionsetup{justification=raggedright,singlelinecheck=false,labelsep=colon,font=footnotesize,skip=-1pt}
+\setbeamertemplate{caption}[numbered]
+\usepackage{subcaption}
+\usepackage[normalem]{ulem}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+}
+
+% --- Figure paths ---
+\graphicspath{{./}{figures/}}
+
+% --- Placeholder box for material to be added (optional arg: box height) ---
+\newcommand{\placeholder}[2][0.52\textheight]{%
+    \begin{center}
+    \setlength{\fboxsep}{8pt}%
+    \fcolorbox{gray}{BoxGrey}{%
+        \begin{minipage}[c][#1][c]{0.95\textwidth}
+            \centering\itshape\color{gray} #2
+        \end{minipage}}%
+    \end{center}}
+
+% --- Provisional value, awaiting the country desk ---
+\newcommand{\tbd}[1]{\textcolor{red}{#1}}
+
+% --- Presentation Info ---
+\title[]{Georgia Case Study}
+\subtitle{Long-Term Output Gains from Productive Spending}
+\author{}
+\institute{}
+\date{}
+
+% --- Layout ---
+\setbeamertemplate{footline}[frame number]
+\setbeamersize{text margin left=1cm,text margin right=1cm}
+
+\begin{document}
+
+% --- Title Slide ---
+\begin{frame}[plain]
+    \titlepage
+\end{frame}
+
+% --- Slide: key takeaways (links to the supporting tables and figures) ---
+\begin{frame}{Key Takeaways}
+    \vspace{1.0em}
+    \scriptsize
+    \begin{itemize}
+        \setlength{\itemsep}{0.5em}
+        \item \textbf{Georgia is modelled on the EMDE structure with its own efficiency gaps.} The main simulations use the country's efficiency gaps from the BCS paper, and the sensitivity simulations use the October 2025 FM gaps; the efficiency reforms close one half of each gap by 2050. \textcolor{red}{Provisional: the steady-state targets are still the EMDE ones, pending the country desk.} The elasticities of the productive channels keep their EMDE values.
+            {\tiny\par\hfill\hyperref[slide:targets]{targets}, \hyperref[slide:params]{parameters}}
+        \item \textcolor{gray}{\textit{[Reallocation results: to be written once the desk targets are in and the Georgia runs are final]}}
+            {\tiny\par\hfill\hyperref[fig:reallocation]{Fig.~\ref*{fig:reallocation}}}
+        \item \textcolor{gray}{\textit{[Efficiency results: to be written once the desk targets are in and the Georgia runs are final]}}
+            {\tiny\par\hfill\hyperref[slide:calib]{gaps}, \hyperref[fig:efficiency]{Figs~\ref*{fig:efficiency}--\ref*{fig:combined}}}
+        \item \textcolor{gray}{\textit{[Sensitivity to the FM gaps: to be written once the desk targets are in and the Georgia runs are final]}}
+            {\tiny\par\hfill\hyperref[fig:efficiencyFM]{Figs~\ref*{fig:efficiencyFM}--\ref*{fig:combinedFM}}}
+    \end{itemize}
+\end{frame}
+
+% --- Slide: steady-state targets (Table 2 of the working paper) ---
+\begin{frame}{Model Calibration: Steady-State Targets}\label{slide:targets}
+    \vspace{0.4em}
+    \begin{center}
+    \fontsize{7pt}{8.4pt}\selectfont
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular}{lllccc}
+        \toprule
+        Symbol & Target & Unit & AE & EMDE & Georgia \\
+        \midrule
+        \multicolumn{6}{@{}l}{\textit{Growth}} \\
+        \addlinespace[0.1em]
+        \quad $g^4-1$ & Annual trend output growth & Percent & 1.6 & 3.0 & \tbd{3.0} \\
+        \addlinespace[0.4em]
+        \multicolumn{6}{@{}l}{\textit{Public spending}} \\
+        \addlinespace[0.1em]
+        \quad $G^{C,SS}/Y^{d,SS}$ & Government consumption & Percent of GDP & 18.0 & 14.0 & \tbd{14.0} \\
+        \quad $I^{GI,SS}/Y^{d,SS}$ & Infrastructure investment & Percent of GDP & 3.0 & 5.0 & \tbd{5.0} \\
+        \quad $I^{GE,SS}/Y^{d,SS}$ & Human-capital investment & Percent of GDP & 1.45 & 2.0 & \tbd{2.0} \\
+        \quad $G^{RD,SS}/Y^{d,SS}$ & Public R\&D spending & Percent of GDP & 0.6 & 0.1 & \tbd{0.1} \\
+        \addlinespace[0.4em]
+        \multicolumn{6}{@{}l}{\textit{Implicit tax rates}} \\
+        \addlinespace[0.1em]
+        \quad $\tau^{c,SS}$ & Consumption tax & Percent & 18 & 15 & \tbd{15} \\
+        \quad $\tau^{w,SS}$ & Labor-income tax & Percent & 25 & 10 & \tbd{10} \\
+        \addlinespace[0.4em]
+        \multicolumn{6}{@{}l}{\textit{Public debt}} \\
+        \addlinespace[0.1em]
+        \quad $b^{SS}/(4Y^{d,SS})$ & Public debt level & Percent of annual GDP & 100 & 60 & \tbd{60} \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+
+    \vspace{0.2em}
+    {\fontsize{6pt}{7.5pt}\selectfont
+        Sources: Bańkowski, K., and A. D. M. Nguyen (2026), ``Spending Smarter: A Model of Public Spending Allocation, Efficiency, and Long-Run Growth,'' IMF Working Paper, International Monetary Fund, Washington, DC; Georgia targets: none received yet. \\
+        Notes: Trend growth is annualized from the quarterly gross rate. Public debt is reported relative to annual GDP; the Dynare implementation divides debt by quarterly GDP and therefore stores four times the ratios shown here. Spending shares are relative to quarterly GDP, while implicit tax rates are measured against their corresponding tax bases; both are unchanged at an annual frequency. \textcolor{red}{Georgia values in red are EMDE placeholders, pending the country desk.} \\
+    }
+\end{frame}
+
+% --- Slide: productive-spending channels (Table 3 of the working paper) ---
+\begin{frame}{Model Calibration: Productive-Spending Channels}\label{slide:params}
+    \vspace{0.2em}
+    \begin{center}
+    \scriptsize
+    \renewcommand{\arraystretch}{1.1}
+    \begin{tabular}{llccc}
+        \toprule
+        & & AE & EMDE & Georgia \\
+        \midrule
+        \multicolumn{5}{@{}l}{\textit{Public infrastructure}} \\
+        \addlinespace[0.1em]
+        \quad $\alpha_G$ & Output elasticity of public infrastructure & 0.054 & 0.17 & 0.17 \\
+        \addlinespace[0.4em]
+        \multicolumn{5}{@{}l}{\textit{Human capital accumulation}} \\
+        \addlinespace[0.1em]
+        \quad $\mu$ & Elasticity w.r.t.\ the public human-capital stock & 0.10 & 0.25 & 0.25 \\
+        \quad $\gamma$ & Elasticity w.r.t.\ the time input & 0.50 & 0.50 & 0.50 \\
+        \addlinespace[0.4em]
+        \multicolumn{5}{@{}l}{\textit{Technology creation and adoption}} \\
+        \addlinespace[0.1em]
+        \quad $\alpha_{HA}$ & Long-run human-capital elasticity & 0.48 & -- & -- \\
+        \quad $\alpha_{RD}$ & Long-run public-R\&D elasticity & 0.09 & -- & -- \\
+        \quad $\rho_A$ & Persistence of created technology & 0.79 & -- & -- \\
+        \quad $\phi$ & Survival rate of technologies & 0.98 & 0.98 & 0.98 \\
+        \quad $\varsigma$ & Elasticity of the adoption probability & 0.80 & 0.10 & 0.10 \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+
+    \vspace{0.8em}
+    {\fontsize{6pt}{7.5pt}\selectfont
+        Sources: Bańkowski, K., and A. D. M. Nguyen (2026), ``Spending Smarter: A Model of Public Spending Allocation, Efficiency, and Long-Run Growth,'' IMF Working Paper, International Monetary Fund, Washington, DC. \\
+        Notes: Structural parameters governing the productive-spending channels. ``--'' marks technology-creation parameters that are inactive outside the advanced-economy calibration; endogenous adoption is retained instead, with $\varsigma=0.10$, so existing unadopted technologies still diffuse into production. Georgia takes the entire EMDE parameter set. \\
+    }
+\end{frame}
+
+% --- Slide: cross-country distribution of the BCS efficiency gaps ---
+\begin{frame}{Spending-Efficiency Gaps Across Countries}\label{slide:gapboxes}
+    \vspace{0.2em}
+    \captionof{figure}{Spending-efficiency gaps in 2023, all countries (1 $-$ efficiency score)}\label{fig:gapboxes}
+    \begin{center}
+        \includegraphics[width=0.72\textwidth]{gapBoxesBCS.pdf}
+    \end{center}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: Bańkowski, K., C. H. Cho, and G. Sher (2026), ``Public Spending Efficiency,'' IMF Working Paper, International Monetary Fund, Washington, DC (BCS); replication dataset, 2023 values. \\
+        Notes: Boxes span the interquartile range of the country gaps, with the median drawn across; whiskers reach the most extreme country within 1.5 interquartile ranges, and countries beyond that are grey points. Brackets give the number of countries. Diamonds mark Georgia, whose gaps are the shaded values in the table on the next slide: infrastructure sits at roughly the 35th percentile and education near the median, while health is at about the 95th percentile. \\
+    }
+\end{frame}
+
+% --- Slide: calibration table of efficiency gaps ---
+\begin{frame}{Calibration of Spending-Efficiency Gaps}\label{slide:calib}
+    \vspace{0.1em}
+    \begin{center}
+    \scriptsize
+    \renewcommand{\arraystretch}{1.05}
+    \setlength{\tabcolsep}{5pt}   % six columns; the default padding overruns the text block
+    \begin{tabular}{llccrr}
+        \toprule
+        Symbol & Efficiency gap ($1-$ efficiency) & AE & EMDE & \multicolumn{2}{c}{Georgia} \\
+        \cmidrule(lr){5-6}
+         & & & & BCS (used) & FM (memo) \\
+        \midrule
+        $e^{GI}$ & Infrastructure & 0.359 & $(0.371+0.441)/2 = 0.406$ & \cellcolor{gray!20}0.260 & 0.476 \\
+        -- & \quad Health & 0.295 & $(0.312+0.308)/2 = 0.310$ & 0.215 & 0.281 \\
+        -- & \quad Education & 0.318 & $(0.348+0.350)/2 = 0.349$ & 0.293 & 0.403 \\
+        $e^{GE}$ & Human capital (average) & 0.306 & 0.329 & \cellcolor{gray!20}0.254 & 0.342 \\
+        $e^{GRD}$ & R\&D & 0.399 & -- & --$^{*}$ & --$^{*}$ \\
+        \midrule
+        \multicolumn{6}{@{}l}{\textit{Closure simulated: one half of the gap, reached gradually by 2050}} \\
+        $\tfrac{1}{2}e^{GI}$ & Infrastructure & 0.180 & 0.203 & \cellcolor{gray!20}0.130 & 0.238 \\
+        $\tfrac{1}{2}e^{GE}$ & Human capital & 0.153 & 0.165 & \cellcolor{gray!20}0.127 & 0.171 \\
+        $\tfrac{1}{2}e^{GRD}$ & R\&D & 0.200 & -- & -- & -- \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+
+    \vspace{0.2em}
+    {\fontsize{6pt}{7.5pt}\selectfont
+        Sources: Bańkowski, K., C. H. Cho, and G. Sher (2026), ``Public Spending Efficiency,'' IMF Working Paper, International Monetary Fund, Washington, DC (BCS); October 2025 Fiscal Monitor (FM). \\
+        Notes: Spending-efficiency gaps (one minus the efficiency score), 2023 values. The AE column uses the advanced-economy median; the EMDE column averages the emerging-market and low-income medians; the human-capital gap is the average of the health and education gaps, for Georgia $(0.215+0.293)/2$. The shaded Georgia figures, from BCS, are used in the main simulations; the FM column is a memo for the sensitivity check. The simulated reforms close one half of each gap, gradually by 2050, judged more realistic than full closure; the lower block gives the amounts closed. $^{*}$Neither source has an R\&D estimate for Georgia; the model keeps the EMDE value, which does not matter here because the public-R\&D technology-creation channel is inactive outside the AE calibration. \\
+    }
+\end{frame}
+
+% --- Three-panel chart slides. \panel places one calibration's chart under a
+%     short heading; the three share a y-axis so they can be read across. ---
+\newcommand{\panel}[2]{%
+    \begin{column}{0.32\textwidth}
+        \centering{\scriptsize\bfseries #1}\par
+        \includegraphics[width=\textwidth]{#2}
+    \end{column}}
+
+% --- Slide: reallocation of expenditure ---
+\begin{frame}{Reallocation of Expenditure}
+    \vspace{0.2em}
+    \captionof{figure}{Gains in output over time (percent deviation from steady state)}\label{fig:reallocation}
+    \begin{columns}[T]
+        \panel{Advanced economies}{reallocationAE\_yd\_lines.pdf}
+        \panel{EMDEs}{reallocationEM\_yd\_lines.pdf}
+        \panel{Georgia}{reallocationGE\_yd\_lines.pdf}
+    \end{columns}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: IMF staff estimates. \\
+        Notes: Output responses to a permanent increase of 1 percent of GDP in 2025 in the expenditure category shown, funded by a cut in public consumption. Markers sit at 2026, 2030, 2040 and 2050; the labels give the 2050 values. The three panels share a vertical axis. There is no R\&D reallocation experiment for EMDEs or Georgia, so those panels carry two lines. \\
+    }
+\end{frame}
+
+% --- Slide: increase in spending efficiency ---
+\begin{frame}{Increase in Spending Efficiency}
+    \vspace{0.2em}
+    \captionof{figure}{Additional gains from closing half of the efficiency gap (percent deviation from steady state)}\label{fig:efficiency}
+    \begin{columns}[T]
+        \panel{Advanced economies}{efficiencyAE\_yd\_lines.pdf}
+        \panel{EMDEs}{efficiencyEM\_yd\_lines.pdf}
+        \panel{Georgia}{efficiencyGE\_yd\_lines.pdf}
+    \end{columns}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: IMF staff estimates. \\
+        Notes: Additional gains from gradually closing one half of the spending-efficiency gap, over and above the reallocation-only baseline: each line is the efficiency-closing scenario minus the corresponding reallocation experiment. Half of the gap is closed gradually by 2050 in every panel. The advanced-economy panel also includes R\&D. The three panels share a vertical axis. \\
+    }
+\end{frame}
+
+% --- Slide: reallocation and efficiency combined ---
+\begin{frame}{Reallocation and Efficiency Combined}
+    \vspace{0.2em}
+    \captionof{figure}{Gains in output over time (percent deviation from steady state)}\label{fig:combined}
+    \begin{columns}[T]
+        \panel{Advanced economies}{combinedAE\_yd\_lines.pdf}
+        \panel{EMDEs}{combinedEM\_yd\_lines.pdf}
+        \panel{Georgia}{combinedGE\_yd\_lines.pdf}
+    \end{columns}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: IMF staff estimates. \\
+        Notes: Output responses to a permanent reallocation of 1 percent of GDP in 2025 towards the category indicated by the colour, funded by a cut in public consumption, when one half of the corresponding spending-efficiency gap is in addition closed gradually by 2050. Figure~\ref{fig:reallocation} shows the same reallocations without the efficiency reform, and Figure~\ref{fig:efficiency} the difference between the two. The advanced-economy panel also includes R\&D, the only calibration in which the R\&D efficiency gap feeds technology creation. The three panels share a vertical axis. \\
+    }
+\end{frame}
+
+% --- Section divider: the sensitivity results that follow ---
+\begin{frame}[plain]
+    \vfill
+    \begin{center}
+        {\Large\bfseries\color{MyBlue} Sensitivity}\\[0.8em]
+        {\large Georgia on the Fiscal Monitor efficiency gaps}\\[1.4em]
+        {\footnotesize The two figures that follow repeat Figures~\ref{fig:efficiency}
+        and~\ref{fig:combined} with Georgia recalibrated on the FM gaps.\\
+        Values on the recalibrated panel are labelled in green.}
+    \end{center}
+    \vfill
+\end{frame}
+
+% --- Slide: spending efficiency, Fiscal Monitor gaps ---
+\begin{frame}{Increase in Spending Efficiency: Fiscal Monitor Gaps}
+    \vspace{0.2em}
+    \captionof{figure}{Additional gains from closing half of the efficiency gap (percent deviation from steady state)}\label{fig:efficiencyFM}
+    \begin{columns}[T]
+        \panel{Advanced economies}{efficiencyAE\_yd\_lines.pdf}
+        \panel{EMDEs}{efficiencyEM\_yd\_lines.pdf}
+        \panel{Georgia, FM gaps}{efficiencyGEfm\_yd\_lines.pdf}
+    \end{columns}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: IMF staff estimates. \\
+        Notes: Figure~\ref{fig:efficiency} recomputed with Georgia's efficiency gaps taken from the October 2025 Fiscal Monitor, 0.476 for infrastructure and 0.342 for human capital, rather than the Bankowski et al.\ (2026) estimates of 0.260 and 0.254. The advanced-economy and EMDE panels are unchanged, as those calibrations have no alternative estimates. Green labels mark the recalibrated panel. All panels close half of the gap gradually by 2050 and share a vertical axis with Figure~\ref{fig:efficiency}. \\
+    }
+\end{frame}
+
+% --- Slide: reallocation and efficiency combined, Fiscal Monitor gaps ---
+\begin{frame}{Reallocation and Efficiency Combined: Fiscal Monitor Gaps}
+    \vspace{0.2em}
+    \captionof{figure}{Gains in output over time (percent deviation from steady state)}\label{fig:combinedFM}
+    \begin{columns}[T]
+        \panel{Advanced economies}{combinedAE\_yd\_lines.pdf}
+        \panel{EMDEs}{combinedEM\_yd\_lines.pdf}
+        \panel{Georgia, FM gaps}{combinedGEfm\_yd\_lines.pdf}
+    \end{columns}
+
+    \vfill
+    {\fontsize{5pt}{6pt}\selectfont
+        Sources: IMF staff estimates. \\
+        Notes: Figure~\ref{fig:combined} recomputed on the Fiscal Monitor gaps, as in Figure~\ref{fig:efficiencyFM}. The larger gaps leave more room for efficiency-led gains, so the Georgia panel rises well above its counterpart in the main results. The reallocation component is unchanged: the reallocation-only paths are identical under either set of gaps, so the whole difference between the two panels is the efficiency closure shown in Figure~\ref{fig:efficiencyFM}. Green labels mark the recalibrated panel. The three panels share a vertical axis with Figure~\ref{fig:combined}. \\
+    }
+\end{frame}
+
+\end{document}

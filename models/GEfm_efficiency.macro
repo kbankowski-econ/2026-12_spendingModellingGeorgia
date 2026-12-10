@@ -1,0 +1,5 @@
+% Georgia efficiency gaps on the October 2025 Fiscal Monitor estimates, 2023
+% values (sensitivity; human capital is the average of the health and education
+% gaps, 0.281 and 0.403). The calibration used in the main results is GEnorm.
+eGI_ss=0.476;
+eGE_ss=0.342;
