@@ -10,7 +10,9 @@ names refer to `models/GE_parameters.macro` and `models/GE*_efficiency.macro`.
 **The country desk proposed four targets on 2026-12-14:** trend growth,
 government consumption, the consumption tax and public debt. They are in
 `models/GE_parameters.macro`, marked `desk`. The other four are still carried
-over from the EMDE calibration and marked `TODO desk`.
+over from the EMDE calibration and marked `TODO desk`. The effect of the four desk
+targets on the results is recorded in
+[`2026-12-14_desk-targets-impact.md`](2026-12-14_desk-targets-impact.md).
 
 Targets in the format of Table 2 of the working paper (for Türkiye the desk
 reported all eight):
