@@ -66,7 +66,7 @@ invoke export presentation
 
 - MATLAB R2024b
 - Dynare 5.5
-- IRIS Toolbox
+- IRIS Toolbox, commit `0a1bd29` ([kbankowski/IRIS-Toolbox](https://github.com/kbankowski/IRIS-Toolbox))
 - Python 3.11 or later
 - A LaTeX distribution with `latexmk` and `pdflatex`
 

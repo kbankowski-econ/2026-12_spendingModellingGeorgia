@@ -1,22 +1,21 @@
 % Georgia-specific calibration         (definition                                    | EM value)
-% PROVISIONAL: no country-desk steady-state targets have been received yet, so
-% every target below is carried over from the EMDE calibration. Replace them
-% once the desk reports Georgia's Table 2 numbers; see
-% calibration/georgia/parameters.md. Until then the Georgia runs differ from
-% the EMDE runs only through the efficiency gaps (GE*_efficiency.macro).
+% PARTIAL: the desk has proposed four Georgia targets (trend growth, public
+% consumption, consumption tax, public debt), marked "desk" below. The other
+% targets marked "TODO desk" are still carried over from the EMDE calibration;
+% see calibration/georgia/parameters.md.
 
 % production and growth
 alphaG=0.17;                         % share of public capital in production         | EM: 0.17
-g=1.0075;                            % constant gross quarterly trend growth         | EM: 1.0075   TODO desk
+g=1.055^0.25;                        % constant gross quarterly trend growth         | EM: 1.0075   desk
 
 % taxes and debt
-taucss=0.15;                         % steady-state consumption tax rate             | EM: 0.15     TODO desk
+taucss=0.18;                         % steady-state consumption tax rate             | EM: 0.15     desk
 tauwss=0.10;                         % steady-state income tax rate                  | EM: 0.10     TODO desk
-byss=0.6*4;                          % steady-state debt to quarterly GDP (annual x4)| EM: 0.6*4    TODO desk
+byss=0.35*4;                         % steady-state debt to quarterly GDP (annual x4)| EM: 0.6*4    desk
 
 % public spending shares of GDP
 Igiy=0.05;                           % public investment                             | EM: 0.05     TODO desk
-Gcy=0.14;                            % public consumption                            | EM: 0.14     TODO desk
+Gcy=0.13;                            % public consumption                            | EM: 0.14     desk
 Igey=0.02;                           % human-capital-related spending                | EM: 0.02     TODO desk
 Grdy=0.001;                          % R&D spending                                  | EM: 0.001    TODO desk
 

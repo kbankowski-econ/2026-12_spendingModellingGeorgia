@@ -5,26 +5,26 @@ Georgia follows the Türkiye case study (repository
 country-specific steady-state targets and spending-efficiency gaps. Model-side
 names refer to `models/GE_parameters.macro` and `models/GE*_efficiency.macro`.
 
-## Table 2: steady-state targets (OPEN)
+## Table 2: steady-state targets (PARTIAL)
 
-**No country-desk numbers have been received yet.** Until they are, every
-target in `models/GE_parameters.macro` is carried over from the EMDE
-calibration, and each is marked `TODO desk`. With those placeholders, the
-Georgia runs differ from the EMDE runs only through the efficiency gaps below.
+**The country desk proposed four targets on 2026-12-14:** trend growth,
+government consumption, the consumption tax and public debt. They are in
+`models/GE_parameters.macro`, marked `desk`. The other four are still carried
+over from the EMDE calibration and marked `TODO desk`.
 
-To request from the desk, in the format of Table 2 of the working paper (for
-Türkiye the desk reported all eight targets):
+Targets in the format of Table 2 of the working paper (for Türkiye the desk
+reported all eight):
 
-| Reported target | Georgia | Model parameter | Conversion | Current placeholder (EM) | Türkiye (for reference) |
+| Reported target | Georgia | Model parameter | Conversion | EM value | Türkiye (for reference) |
 | --- | --- | --- | --- | --- | --- |
-| Annual trend output growth | _tbd_ | `g` (gross quarterly) | `(1+x)^0.25` | 1.0075 (3.03 %/yr) | 3.2 % |
-| Government consumption | _tbd_ | `Gcy` | share | 0.14 | 14.0 % |
+| Annual trend output growth | **5.5 %** (`1.055^0.25`) | `g` (gross quarterly) | `(1+x)^0.25` | 1.0075 (3.03 %/yr) | 3.2 % |
+| Government consumption | **13.0 %** | `Gcy` | share | 0.14 | 14.0 % |
 | Infrastructure investment | _tbd_ | `Igiy` | share | 0.05 | 4.0 % |
 | Human capital investment | _tbd_ | `Igey` | share | 0.02 | 3.0 % |
 | Public R&D spending | _tbd_ | `Grdy` | share | 0.001 | 0.4 % |
-| Consumption tax | _tbd_ | `taucss` | rate | 0.15 | 15 % |
+| Consumption tax | **18 %** | `taucss` | rate | 0.15 | 15 % |
 | Labor-income tax | _tbd_ | `tauwss` | rate | 0.10 | 28 % |
-| Public debt level | _tbd_ | `byss` (quarterly GDP) | `x*4` | 2.4 (60 %) | 30 % |
+| Public debt level | **35 %** (`0.35*4`) | `byss` (quarterly GDP) | `x*4` | 2.4 (60 %) | 30 % |
 
 After the macro is updated, rerun the Georgia experiments with
 `MODEL_FILTER=GE_ invoke models`, then `invoke export presentation`. Also update
